@@ -44,12 +44,15 @@
       a.innerHTML='<i aria-hidden="true"></i><span></span>';a.lastChild.textContent=n;
       toc.appendChild(a);return a;
     });
+    var shown=null;
     var mark=function(){
       var cur=0;
       // erst ab dem ersten Abschnitt zeigen und vor "Nächstes Projekt" wieder ausblenden
       toc.classList.toggle('show',secs[0].getBoundingClientRect().top<innerHeight*.45&&body.getBoundingClientRect().bottom>innerHeight*.7);
       secs.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.35)cur=i});
       items.forEach(function(a,i){a.classList.toggle('on',i===cur);if(i===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+      // mobil: aktuellen Abschnitt in der Leiste ins Bild schieben
+      var on=items[cur];if(toc.scrollWidth>toc.clientWidth&&on!==shown){shown=on;toc.scrollLeft=on.offsetLeft-(toc.clientWidth-on.offsetWidth)/2}
     };
     mark();addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);
   }
