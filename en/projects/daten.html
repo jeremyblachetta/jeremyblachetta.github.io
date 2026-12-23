@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Makes Germany Grow – Jeremy Blachetta</title>
+<!--meta--><meta name="description" content="Could immigration make up for Germany’s birth deficit? A data story as a video and interactive website."><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:title" content="What Makes Germany Grow – Jeremy Blachetta"><meta property="og:description" content="Could immigration make up for Germany’s birth deficit? A data story as a video and interactive website."><meta property="og:image" content="https://jeremyblachetta.github.io/assets/daten/hero.jpg"><meta name="twitter:card" content="summary_large_image"><!--/meta-->
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="alternate" hreflang="de" href="https://jeremyblachetta.github.io/projects/daten.html"><link rel="alternate" hreflang="en" href="https://jeremyblachetta.github.io/en/projects/daten.html"></head>
+<body>
+<header class="nav"><div class="wrap">
+  <a href="../index.html" class="logo">JB<i>.</i></a>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../projects.html" class="on">Projects</a></li><li><a href="../about.html">About</a></li><li class="lang"><a href="../../projects/daten.html" hreflang="de" lang="de" aria-label="Deutsche Version">DE</a></li></ul>
+</div></header>
+<main class="cs">
+<div class="wrap cs-head">
+  <div class="label rv"><a class="back" href="../projects.html">Projects</a><span class="sl" aria-hidden="true"> / </span>Data visualization</div>
+  <h1 class="rv">What Makes Germany Grow</h1>
+  <p class="lead rv">Could immigration make up for the birth deficit?<br>A data story as a video and interactive website.</p><p class="langnote">The graphics, the video and the interactive website of this project are in German.</p>
+  <dl class="meta rv"><div><dt>Context</dt><dd>University project,<br>2nd semester interaction design</dd></div><div><dt>Timeframe</dt><dd>Winter semester 2026/27,<br>4 weeks</dd></div><div><dt>Team</dt><dd>Jeremy Blachetta,<br>Philipp Holbeck,<br>Josua Meißner</dd></div><div><dt>Role</dt><dd>Research, concept,<br>data visualization, prototyping</dd></div><div><dt>Outcome</dt><dd>Video and<br>interactive website</dd></div><div><dt>Tools</dt><dd>HTML/CSS, JavaScript,<br>GitHub, Claude Code</dd></div></dl>
+  <div class="hero-img rv"><img width="1600" height="900" src="../../assets/daten/hero.jpg" alt="What Makes Germany Grow"></div>
+</div>
+<section id="aufgabe"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Brief</b></span><h2>Finding an aha moment in data</h2></div><div class="body"><div class="daten"><p>We were asked to find a dataset with an aha moment hidden in it and tell it in a video of no more than two minutes, in such a way that the audience arrives at the insight on their own.</p></div></div></div></div></section><section id="ideen"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Ideas</b></span><h2>Collect first, then decide</h2></div><div class="body"><div class="daten"><p>At the start we looked for datasets and collected many possible topics.</p>
+<ul class="ideen rv"><li><span>Immigration and emigration in Germany</span></li><li><span>Availability of housing</span></li><li><span>Cash versus card</span></li><li><span>Train delays</span></li><li><span>Space debris</span></li><li><span>Social benefits, e.g. unemployment benefit and citizen’s allowance</span></li><li class="sel"><span>Diseases and causes of death</span><em>First attempt</em></li></ul>
+<p>Many of these topics could have delivered an aha moment. But we found diseases and causes of death especially interesting, above all seeing how they had developed over the years.</p></div></div></div></div></section><section id="umweg"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>First attempt</b></span><h2>Causes of death:<br>an aha moment that could not be told quickly</h2></div><div class="body"><div class="daten"><p>The data on this topic led to our first core question:<br><strong class="frage1">What do people die of worldwide and in Germany, and how has that changed since 1980?</strong></p>
+<h3>Data and first approaches</h3>
+<p>The data comes from the Global Burden of Disease Study (IHME). We collected it, took inspiration from visual representations online and tried out first ways of visualizing it. Then we considered which parameters we could use for the story: development across age, individual age groups and the comparison between sexes. We tried various charts and representations for this, for example line charts and radial views.</p>
+<div class="g3 rv">
+<figure class="zoom"><img width="1440" height="810" src="../../assets/daten/tod-linien.jpg" alt="Line chart with more than twenty causes of death worldwide from 1980 to 2023" loading="lazy"><figcaption>All causes of death in one line chart</figcaption></figure>
+<figure class="zoom"><img width="1440" height="810" src="../../assets/daten/tod-radial.jpg" alt="Radial view with all causes of death around a yearly circle" loading="lazy"><figcaption>Radial view with timeline</figcaption></figure>
+<figure class="zoom"><img width="1440" height="810" src="../../assets/daten/tod-atemwege.jpg" alt="Respiratory infections and tuberculosis in Germany: heatmap of age groups and radial chart" loading="lazy"><figcaption>Heatmap of the age groups of one category</figcaption></figure>
+</div>
+<div class="neben"><div><h3>The heatmap</h3>
+<p>We liked the heatmap visualization best. So we pursued it further, for example for the age groups of a single category such as respiratory infections and tuberculosis.</p></div><figure class="rv zoom"><img width="1440" height="810" src="../../assets/daten/tod-heatmap.jpg" alt="Light variant with a list of causes of death and a heatmap by age and year" loading="lazy"><figcaption>Heatmap by age group and year, light variant for comparing individual causes of death</figcaption></figure></div>
+<h3>Why we dropped the topic</h3>
+<p>It never really clicked, though. The topic seemed exciting at first glance, and there were aha moments in the data. But we could not get them across right away. The data is divided into 7 main categories and 21 subcategories. 7 were too few and too general for us. 21 worked better, but behind those there are again many individual diseases with their own technical terms. The deeper we went, the less interesting it became. The terms were not clear, neither for the main categories nor for the individual diseases, and even for the 21 subcategories it was not clear what exactly belonged to them. We would have had to keep explaining what counts as what. With just one category, however, the development over the years was lost and the aha moment got weaker.</p></div></div></div></div></section><section id="neustart"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Fresh start</b></span><h2>From deaths to population</h2></div><div class="body"><div class="daten"><p>Looking for a new idea, we moved from diseases to an obvious question: if people die of diseases, how many die in total, and how many are born?</p></div></div></div></div></section><section id="eda"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Data</b></span><h2>Finding and checking data</h2></div><div class="body"><div class="daten"><p>To answer the question, we collected official data for Germany on births, deaths and population, each yearly from 1950 to 2025. We first gathered the entire available period, because the further back, the better. There are eight datasets in total.</p>
+<div class="cols rv">
+<div>
+<h3>Where the data comes from</h3>
+<ul class="takeaways">
+<li><b>Federal Statistical Office (Destatis)</b>Births, deaths, population and migration for Germany, West and East.</li>
+<li><b>Statistical Yearbook of the GDR</b>Figures for East Germany before 1990, as a check. How far we could use them was still open.</li>
+<li><b>Eurostat</b>Supplementary migration series.</li>
+</ul>
+</div>
+<div>
+<h3>Completeness and consistency</h3>
+<ul class="takeaways">
+<li><b>Checking for gaps</b>Every series has to cover every year, otherwise the animation jumps.</li>
+<li><b>Cross-checking the balance</b>Population in 1990 plus births minus deaths plus net migration should roughly give the 2025 figure. The calculation comes out about 2.7 million higher, mainly because the official population figure was revised downwards with the censuses of 2011 and 2022.</li>
+</ul>
+</div>
+</div>
+<h3>What the data showed</h3>
+<p>In the data we saw that until around 1971, more people were born than died. Since the early 1970s, however, comparing the two shows a deficit year after year, now for more than five decades. What makes up for this deficit? Migration was the obvious candidate. So we then looked for data on immigration and emigration, that is, net migration.</p>
+<p>The migration data revealed a relationship between deficit and migration over the years that we had not expected. We found this very exciting and therefore decided to pursue the topic.</p></div></div></div></div></section><section id="absolut"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Absolute / Relative</b></span><h2>People instead of percentages</h2></div><div class="body"><div class="daten"><p>Already when thinking about how to present the data, we deliberately chose absolute numbers: the actual number of people instead of percentages or rates.</p>
+<p>Relative values make countries and years comparable, even when a population grows or shrinks. But our story is about people who are born, die, arrive and leave. That around 352,000 more people died than were born in 2025 is more tangible than a percentage, and that is how we wanted to show the data later.</p></div></div></div></div></section><section id="fragen"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Preliminary core question</b></span><h2>Could immigration make up for Germany’s birth deficit?</h2></div><div class="body"><div class="daten"><p>Based on the collected data, we formulated a core question meant to make our exciting finding visible. The visualization should later answer it intuitively and quickly. We had not yet set a time period at this point.</p>
+<p>So that the answer is not simply given away, we split the core question into two sub-questions.</p>
+<div class="g2 rv">
+<div class="dcard"><span class="ftag">Question 1</span><h3>How would Germany’s population have changed without immigration and emigration?</h3></div>
+<div class="dcard"><span class="ftag">Question 2</span><h3>What has influenced Germany’s population development?</h3></div>
+</div></div></div></div></div></section><section id="paradigmen"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Paradigms</b></span><h2>Tell first, then explore</h2></div><div class="body"><div class="daten"><p>Our first design idea was to combine two forms of presentation: a guided animation conveys the data story step by step, and an interactive dashboard then invites you to explore.</p>
+<div class="g2 rv">
+<div class="col"><h3>Animation</h3><figure class="zoom light"><img width="1337" height="992" src="../../assets/daten/skizze-animation.jpg" alt="Pencil sketch: on the left a circle for West Germany and the GDR with immigrants and emigrants, on the right circles for both with live births and deaths, the year 1980 in the middle" loading="lazy"></figure><p>Here we wanted to animate both on one page: one model with and one without net migration, side by side and still with the GDR as its own circle that would later join West Germany. Each population is a circle. Births and immigration stream in, deaths and emigration stream out.</p></div>
+<div class="col"><h3>Dashboard</h3><figure class="zoom light"><img width="1400" height="984" src="../../assets/daten/skizze-dashboard.jpg" alt="Pencil sketch of the dashboard: line chart of the deficits, pie chart of the population, timeline from 1991 to 2023 and sidebar" loading="lazy"></figure><p>For the dashboard we had line, bar and pie charts in mind. A timeline would put events into context, a switch would toggle between “without” and “with migration”, and a sidebar would explain why we need immigration.</p></div>
+</div>
+<h3>What changed during implementation</h3>
+<p>While building it, we noticed that too many things were happening at once in the animation. So we decided to show the models separately and introduce each with a question. We also dropped the GDR: we had found data, but would have had to combine it in roundabout ways from different sources, which partly contradicted each other. The story therefore only begins after reunification, in 1991. From then on there is a continuous series for Germany as a whole.</p>
+<p>This settled the time period, and we could formulate our final core question.</p></div></div></div></div></section><section id="finale"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Final core question</b></span><h2>Could immigration make up for Germany’s birth deficit?</h2></div><div class="body"><div class="daten"><p class="zeitraum">1991–2025</p></div></div></div></div></section><section id="abfolge"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Sequence</b></span><h2>Six slides, one flow</h2></div><div class="body"><div class="daten">
+<p>While building it, we also had the idea of making it all a website instead of just a video. That way the story can be explored again and again. The video would then be created later from the website. The sketches turned into a fixed sequence of six slides: each sub-question gets its own animation, and the result brings the two together.</p>
+<div class="rv">
+<div class="flow"><div class="fg"><div class="r"><div class="n q">Question 1</div><span class="ar">→</span><div class="n a">Animation 1</div></div><div class="t">Question 1 + Animation 1: birth deficit</div></div><span class="ar">→</span><div class="fg"><div class="r"><div class="n q">Question 2</div><span class="ar">→</span><div class="n a">Animation 2</div></div><div class="t">Question 2 + Animation 2: net migration</div></div><span class="ar">→</span><div class="n a">Outcome</div><span class="ar">→</span><div class="n d">Dashboard</div></div>
+</div></div></div></div></div></section><section id="umsetzung"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Implementation</b></span><h2>The website, slide by slide</h2></div><div class="body"><div class="daten"><div class="slide rv">
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/frage.jpg" alt="Question slide: How would Germany’s population have changed without immigration and emigration?" loading="lazy"></figure>
+<div><span class="ftag">Question 1</span><h3>The opening</h3><p>The first sub-question types itself onto the screen letter by letter.</p></div>
+</div>
+
+<div class="slide rev rv">
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/animation-1.jpg" alt="Animation 1: green dots for live births stream into the circle from the left, red dots for deaths leave it to the right" loading="lazy"></figure>
+<div><span class="ftag">Animation 1</span><h3>Without migration</h3><p><i class="dot birth" aria-hidden="true"></i>Live births stream in.<br><i class="dot death" aria-hidden="true"></i>Deaths stream out.</p><p>The circle shows how many people would live in Germany without immigration and emigration. One dot stands for 3,000 people. We tuned this value on screen: the streams should be dense enough to make the quantity felt without overloading the picture.</p></div>
+</div>
+
+<div class="slide rv">
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/differenz.jpg" alt="Difference slide: bars of the yearly birth deficit from 1991 to 2025, the total of minus 5,604,503 and the second sub-question" loading="lazy"></figure>
+<div><span class="ftag">Difference + Question 2</span><h3>The deficit in numbers</h3><p>The birth deficit builds up bar by bar. Then the second sub-question leads on to migration.</p></div>
+</div>
+
+<div class="slide rev rv">
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/animation-2.jpg" alt="Animation 2: immigration in turquoise and emigration in orange, with the 2012 euro crisis event on the timeline" loading="lazy"></figure>
+<div><span class="ftag">Animation 2</span><h3>With migration</h3><p><i class="dot in" aria-hidden="true"></i>Immigration streams in.<br><i class="dot out" aria-hidden="true"></i>Emigration streams out.</p><p>The circle shows the actual population. Events on the timeline explain the migration.</p></div>
+</div>
+
+<div class="slide rv">
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/ergebnis.jpg" alt="Result slide: birth deficit minus 5,604,503, net migration plus 12,022,864, surplus from immigration plus 6,418,361" loading="lazy"></figure>
+<div><span class="ftag">Outcome</span><h3>The answer</h3><p>At the end, birth deficit and net migration meet once more and answer the core question.</p></div>
+</div>
+
+<div class="dash rv">
+<span class="ftag">Dashboard</span><h3>Explore for yourself</h3>
+<p>At the end of the website is the dashboard with two views. A collapsible box also explains “Why immigration matters”.</p>
+<div class="g2">
+<div>
+<h4>With and without migration</h4>
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/dashboard-wanderung.jpg" alt="Dashboard with and without migration: actual population and dashed model without migration from 1991 to 2025" loading="lazy"></figure>
+<p>Here the two models from the animations meet, as numbers or in percent. On the right are the values for the selected year and the gap. It is smaller than net migration because the actual population also includes the census corrections.</p>
+<p>The point cloud makes the gap visible, one dot stands for 50,000 people. Stars mark important events, a click explains them.</p>
+</div>
+<div>
+<h4>Population balance</h4>
+<figure class="zoom"><img width="1600" height="900" src="../../assets/daten/dashboard-bilanz.jpg" alt="Population balance dashboard: bars for birth deficit and net migration per year with a line for the overall balance" loading="lazy"></figure>
+<p>The bars show birth deficit and net migration, the white line the overall balance. Hovering reveals the values, and the point cloud shows the ratio between the two.</p>
+<p>Under “Individual values”, births, deaths, immigration and emigration appear as separate colored lines.</p>
+</div>
+</div>
+</div></div></div></div></div></section><section id="iteration"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Iterations</b></span><h2>Before and after</h2></div><div class="body"><div class="daten"><p>The core question stayed the same, the presentation developed step by step.</p>
+<h3>The animation</h3>
+<p>In the sketch, the dots still moved from bottom to top. With a separate page per question, we could move them from left to right. Then we calmed the page down: the question large above the circle, a plain ring instead of the glow, larger dots that end at the edge, and dark gray instead of black.</p>
+<div class="g2 rv">
+<figure class="zoom"><figcaption>Before</figcaption><img width="1440" height="810" src="../../assets/daten/v1-animation.jpg" alt="First version of the animation with a glowing circle and the question top left" loading="lazy"></figure>
+<figure class="zoom"><figcaption>After</figcaption><img width="1600" height="900" src="../../assets/daten/animation-1.jpg" alt="Final animation with a plain ring and the question in the center" loading="lazy"></figure>
+</div>
+<h3>The result</h3>
+<p>At first the slide showed only the surplus and one explanatory sentence. Now birth deficit and net migration stand next to it, so you can see how the figure comes about. The values differ slightly because the first version went up to 2023, the final one up to 2025.</p>
+<div class="g2 rv">
+<figure class="zoom"><figcaption>Before</figcaption><img width="1440" height="810" src="../../assets/daten/v1-ergebnis.jpg" alt="First version of the result with one large circle" loading="lazy"></figure>
+<figure class="zoom"><figcaption>After</figcaption><img width="1600" height="900" src="../../assets/daten/ergebnis.jpg" alt="Final result with point cloud and both values" loading="lazy"></figure>
+</div>
+<h3>The dashboard</h3>
+<p>One full page in the sketch became two views, and the pie chart was dropped. The interim version still showed too much at once. Now the right side only holds what belongs to the balance, values appear on hover, and the heading asks a question.</p>
+<div class="g2 rv">
+<figure class="zoom"><figcaption>Before</figcaption><img width="1440" height="810" src="../../assets/daten/v3-explorer.jpg" alt="Earlier “Understanding the population” dashboard with bar chart and seven values in the side panel" loading="lazy"></figure>
+<figure class="zoom"><figcaption>After</figcaption><img width="1600" height="900" src="../../assets/daten/dashboard-bilanz.jpg" alt="Final population balance dashboard with a question as title, overall balance line, event stars and three values" loading="lazy"></figure>
+</div>
+<h3>Feedback</h3>
+<p>Shortly before the presentation, when the concept and first prototype were in place and we were already quite satisfied, we got feedback from our professor. As a result we made the boxes that appear on hover more transparent, worked on the text sizes, presented information more clearly and made the whole thing more interactive.</p></div></div></div></div></section><section id="ergebnis"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Outcome</b></span><h2>A video and an interactive website</h2></div><div class="body"><div class="daten"><p>The result is a video of just under two minutes that tells our data story, and an interactive website where you can explore it yourself.</p>
+<figure class="rv zoom"><video controls muted playsinline preload="metadata" poster="../../assets/daten/frage.jpg" src="../../assets/daten/finales-video.mp4"></video><figcaption>Our final video</figcaption></figure>
+<div><a class="btn" href="../../assets/daten/demo/index.html" target="_blank" rel="noopener">Try the website</a></div></div></div></div></div></section><section id="erkenntnisse"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Reflection</b></span><h2>What I take away from the project</h2></div><div class="body"><div class="daten"><p>The most important part happened not in the code but in the question of what the data should actually tell.</p>
+<div class="g3 rv">
+<div class="dcard"><h3>Starting over is worth it</h3><p>Even when a lot of work has already gone into a topic, an honest look at it pays off. If it does not fit, starting over is right, even if it takes more time.</p></div>
+<div class="dcard"><h3>Data needs a story</h3><p>Placed side by side as static figures, numbers say little. Built as a story, with questions that lead to the answer step by step, they become understandable.</p></div>
+<div class="dcard"><h3>Working together with GitHub</h3><p>I gained my first experience with GitHub, and it helped us a lot. Because we took turns working on the project, we had to coordinate clearly as a team.</p></div>
+<div class="dcard"><h3>Less data, more meaning</h3><p>More than twenty categories are overwhelming. Four values, births, deaths, immigration and emigration, tell a clear story, each with its own fixed color.</p></div>
+</div><p class="credits">Federal Statistical Office (Destatis), Eurostat. First attempt: Global Burden of Disease Study 2023 (IHME), World Bank.</p></div></div></div></div></section>
+</main>
+<footer><nav class="wrap more" aria-labelledby="more-h"><h2 id="more-h">More projects</h2><ul><li><a href="wecker.html"><span class="thumb"><img width="1800" height="1013" src="../../assets/wecker/hero.jpg" alt="" loading="lazy"></span><span class="name">Dein Wecker</span></a></li><li><a href="ipod.html"><span class="thumb"><img width="1920" height="1080" src="../../assets/ipod/hero.jpg" alt="" loading="lazy"></span><span class="name">iPod Redesign</span></a></li><li><a href="dymo.html"><span class="thumb"><img width="1920" height="1080" src="../../assets/dymo/hero.jpg" alt="" loading="lazy"></span><span class="name">Interaction Mapping</span></a></li></ul></nav><div class="wrap"><span>© 2026 Jeremy Blachetta</span><a href="../datenschutz.html">Privacy</a></div></footer>
+<script src="../../js/main.js"></script>
+</body>
+</html>

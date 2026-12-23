@@ -470,7 +470,7 @@ main:focus{outline:none}
 #finale .daten .tq{margin-top:28px}
 #abfolge .daten>p:first-child{margin-top:0}
 #finale h2{font-size:clamp(32px,4.4vw,54px);line-height:1.12;text-wrap:balance}
-#finale .daten .zeitraum{font-size:1.4rem;font-weight:700;color:#111;margin-bottom:12px}
+#finale .daten .zeitraum{font-size:1.2rem;font-weight:400;color:#55555b;margin-bottom:12px}
 #finale .daten .zeitraum{margin-top:-24px;margin-bottom:40px}
 
 /* Umsetzung: schlichte Etiketten, Dashboard ohne Kasten, Titel über den Bildern */
@@ -1246,3 +1246,11 @@ footer .wrap a[href$="datenschutz.html"]:hover{text-decoration:underline}
 .toc a.on{color:#111;font-weight:600;border-bottom-color:#111}
 html:has(.toc){scroll-padding-top:120px}
 }
+/* Sprachumschalter und englische Seiten */
+.nav ul li.lang{border-left:1px solid #dcdcd8;padding-left:20px;margin-left:-8px}
+.nav ul li.lang a{font-size:12px;letter-spacing:.06em;color:#6b6b71}
+.nav ul li.lang a:hover{color:#111}
+@media(max-width:480px){.nav ul{gap:18px}.nav ul li.lang{padding-left:14px;margin-left:-4px}}
+.cs-head .langnote{margin-top:16px;font-size:14px;color:#66666c}
+html[lang="en"] .daten ul.ideen::before{content:"Topics collected"}
+html[lang="en"] .daten p.credits::before{content:"Data sources"}

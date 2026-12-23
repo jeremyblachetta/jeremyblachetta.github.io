@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iPod Redesign – Jeremy Blachetta</title>
+<!--meta--><meta name="description" content="A music armband for the gym, developed from the problems of the iPod nano in a design sprint and tested."><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="icon" href="../../favicon.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:title" content="iPod Redesign – Jeremy Blachetta"><meta property="og:description" content="A music armband for the gym, developed from the problems of the iPod nano in a design sprint and tested."><meta property="og:image" content="https://jeremyblachetta.github.io/assets/ipod/hero.jpg"><meta name="twitter:card" content="summary_large_image"><!--/meta-->
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="alternate" hreflang="de" href="https://jeremyblachetta.github.io/projects/ipod.html"><link rel="alternate" hreflang="en" href="https://jeremyblachetta.github.io/en/projects/ipod.html"></head>
+<body>
+<header class="nav"><div class="wrap">
+  <a href="../index.html" class="logo">JB<i>.</i></a>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../projects.html" class="on">Projects</a></li><li><a href="../about.html">About</a></li><li class="lang"><a href="../../projects/ipod.html" hreflang="de" lang="de" aria-label="Deutsche Version">DE</a></li></ul>
+</div></header>
+<main class="cs">
+<div class="wrap cs-head">
+  <div class="label rv"><a class="back" href="../projects.html">Projects</a><span class="sl" aria-hidden="true"> / </span>Design Sprint</div>
+  <h1 class="rv">iPod Redesign</h1>
+  <p class="lead rv">The problems found in a first-use test with the iPod nano lead to a music armband for the gym.</p><p class="langnote">The screens, sketches and video of this project are in German.</p>
+  <dl class="meta rv"><div><dt>Context</dt><dd>University project,<br>1st semester interaction design</dd></div><div><dt>Timeframe</dt><dd>Summer semester 2026,<br>2 weeks</dd></div><div><dt>Team</dt><dd>Jeremy Blachetta,<br>Philipp Holbeck,<br>Josua Meißner</dd></div><div><dt>Role</dt><dd>Research, concept,<br>Prototyping, user testing</dd></div><div><dt>Outcome</dt><dd>Armband concept<br>and tested prototype</dd></div><div><dt>Tools</dt><dd>Figma, Affinity</dd></div></dl>
+  <div class="hero-img rv"><img width="1920" height="1080" src="../../assets/ipod/hero.jpg" alt="iPod Redesign"></div>
+</div>
+<section id="aufgabe"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Starting point</b></span><h2>From the mapping to a better control concept</h2></div><div class="body"><div class="daten ipod"><h3 class="sub first">Brief</h3><p>As a basis we were assigned an existing interaction mapping that documents the first use of an iPod. In a design sprint we were to solve the usability problems visible there, develop a user-centered control concept and test it as an interactive prototype.</p><h3 class="sub">The iPod</h3><div class="cols rv" >
+<figure class="rv"><img width="782" height="1740" src="../../assets/ipod/ipod-zeichnung.png" alt="Drawing of the iPod nano with click wheel: Menu, Forward, Back, Play/Pause"><figcaption>Starting point: iPod nano (1st generation)</figcaption></figure>
+<div>
+<p>The iPod was a big step at the time. But the technology set limits: no touch display, a small screen and a click wheel that holds almost every function. Many problems from the test come exactly from this.</p>
+<p>Today, touch displays, slim designs and Bluetooth are taken for granted. So the question was: what would an iPod look like if you redesigned it today for a specific situation?</p>
+</div>
+</div><h3 class="sub">The sprint</h3>
+<p>A classic design sprint lasts five consecutive days. We also had five sprint days, but spread over two weeks: three Mondays and two Thursdays. Most of the work happened on those days, though not entirely without work in between. This gave us a bit more time than in a real sprint, but the structure stayed the same:</p>
+<div class="sprint rv">
+<div><i>01</i><b>Understand</b><small>Analyzing the mapping, goals, target group, interview</small></div>
+<div><i>02</i><b>Sketch</b><small>Research, Crazy 8s, detailed concepts</small></div>
+<div><i>03</i><b>Decide</b><small>Compare concepts and choose one</small></div>
+<div><i>04</i><b>Prototype</b><small>Size, layout, printouts, Figma</small></div>
+<div><i>05</i><b>Test</b><small>User test, analysis, adjustment</small></div>
+</div></div></div></div></div></section><section id="mapping"><div class="wrap"><div class="row"><div class="side rv"><span class="label" data-toc="Mapping"><b>Understand / Mapping</b></span><h2>What went wrong in the first-use test</h2></div><div class="body"><div class="daten ipod"><p>From the mapping we first collected all stumbling blocks and then grouped them into three problem areas. Almost everything sits on one wheel: menu, forward, back, play/pause, volume and scrolling.</p>
+<div class="g3 rv probs">
+<div class="dcard"><h3>Unclear control logic</h3><ul><li>Buttons with double functions, no clear assignment</li><li>No back button, trying to go back restarts the song</li><li>It is not clear what the Hold switch (key lock) is for</li></ul></div>
+<div class="dcard"><h3>Missing feedback</h3><ul><li>It is not clear whether music is playing</li><li>No haptic feedback when pressing and scrolling</li><li>The screen turns off quickly, after which the status is no longer visible</li></ul></div>
+<div class="dcard"><h3>Affordance and ergonomics</h3><ul><li>Controls do not look like they can be operated</li><li>It is not apparent that you can slide across the wheel</li><li>You have to work out the volume control yourself</li><li>The device is small and slippery, especially for large hands</li></ul></div>
+</div><h3>This led to three goals</h3>
+<div class="g3 rv">
+<div class="dcard"><span class="num">1</span><h3>Intuitive navigation</h3><p>Find and switch music and playlists without prior knowledge.</p></div>
+<div class="dcard"><span class="num">2</span><h3>Clear status</h3><p>Playback and system status are recognizable through feedback at all times.</p></div>
+<div class="dcard"><span class="num">3</span><h3>Easy operation</h3><p>An interaction that works in many situations and for many people.</p></div>
+</div></div></div></div></div></section><section id="kontext"><div class="wrap"><div class="row"><div class="side rv"><span class="label" data-toc="Context"><b>Understand / Context</b></span><h2>One context: music at the gym</h2></div><div class="body"><div class="daten ipod"><p>Our third goal was operation for many people and situations. But a device “for everyone” can hardly be designed. First we collected user groups and situations, from students studying to seniors to people who only have one hand free, for example on a bus or train. Playing them through, we noticed that use follows almost the same pattern everywhere: you take out your phone or player, choose a playlist, press play and change the song. This made it hard to pin down where exactly the problems lie.</p><p>What differs above all are the circumstances. Sweaty or greasy hands, sun on the display, loud surroundings or little time during sport make the iPod hard to use. The basic functions stay the same: play, pause, forward, back, volume. What we redesign is how you operate them in a specific situation. That is why we settled on one context.</p><div class="dcard ziel rv">
+<div class="kicker">Chosen target group</div>
+<h2>Physically active people at the gym</h2>
+<p>That is exactly where all the problems come together. You have little time and no free hand, you sweat and want to concentrate on your workout.</p>
+</div></div></div></div></div></section><section id="interview"><div class="wrap"><div class="row"><div class="side rv"><span class="label" data-toc="Interview"><b>Understand / Interview</b></span><h2>What really gets in the way during a workout</h2></div><div class="body"><div class="daten ipod"><p>For the interview we chose a person who had only recently started training. The questions were about the phone at the gym, switching songs and playlists, and what an ideal player for training would have to be like.</p>
+<p class="quote rv">“On the cross trainer you can’t concentrate on changing something on your phone. It takes too long.”<br><small>Interviewee</small></p>
+<h3 class="erk">Insights from the interview</h3>
+<div class="g3 rv probs">
+<div class="dcard"><span class="num">1</span><h3>The phone gets in the way</h3><ul><li>It constantly has to be put aside and then lies on the floor.</li><li>It is still needed, because of the training plan.</li><li>Wearing it on your thigh gets in the way while training.</li></ul></div>
+<div class="dcard"><span class="num">2</span><h3>Controlling takes too long</h3><ul><li>Changing a song means picking up the phone, unlocking it and searching every time.</li><li>With some exercises that is not possible at all.</li><li>On the headphones you can only change the volume.</li><li>Finding a specific playlist takes too long.</li></ul></div>
+<div class="dcard"><span class="num">3</span><h3>MP3 players are cumbersome</h3><ul><li>Cables get tangled while training.</li><li>Moving music onto the device via the computer is too much effort.</li><li>What is wanted is something light with Bluetooth that you can clip on.</li></ul></div>
+</div>
+<h3>How Might We questions</h3>
+<p>From the problems in the mapping and the insights from the interview we formulated “How Might We” questions. They turn problems into open questions that can be answered with ideas, and were the basis for the sketch phase. We made one of them the core question, because it sums up what the redesign has to achieve at the gym.</p>
+<div class="tq rv"><span class="k">Core question</span><p>How might we design the device so that it does not get in the way during training but is always easy to reach?</p></div>
+<div class="kicker weitere">Further questions</div>
+<div class="g3 rv hmwq">
+<div class="dcard"><p>How might we make the controls and the mapping of the basic functions as intuitive as possible?</p></div>
+<div class="dcard"><p>How might we make switching songs and playlists as quick and uncomplicated as possible?</p></div>
+<div class="dcard"><p>How might we make sure that people always get clear and helpful feedback on their input?</p></div>
+</div></div></div></div></div></section><section id="sketch"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Sketch</b></span><h2>Research and first ideas</h2></div><div class="body"><div class="daten ipod"><p>First we analyzed current MP3 players. Then we looked at indirect competitors:<br>smartwatch, smart ring, AR glasses and sports headphones.</p>
+<div class="cols rv">
+<figure class="rv zoom"><img width="1090" height="900" data-w="1400" src="../../assets/ipod/mp3-player.jpg" alt="Three MP3 players with pros and cons"><figcaption>MP3 players compared</figcaption></figure>
+<div>
+<h3>What we took with us</h3>
+<ul class="takeaways">
+<li><b>A display helps</b>Without a screen there is no answer to “Where am I right now?”.</li>
+<li><b>Few, unambiguous buttons</b>Louder and quieter have to be distinguishable by touch.</li>
+<li><b>Physical controls show the state</b>A slider shows where you are.</li>
+<li><b>Worn close to the body</b>Wearables hardly get in the way during sport, but touch alone is difficult with sweaty fingers.</li>
+<li><b>Music has to get onto the device easily</b>Bluetooth instead of cables, no detour via the laptop.</li>
+</ul>
+</div>
+</div>
+<p>Then each of us did Crazy 8s.</p>
+<figure class="rv zoom"><div class="gal">
+<div class="gal-row"><img width="1600" height="1111" data-w="1600" src="../../assets/ipod/crazy8-1.jpg" style="flex:1.44" alt="Crazy 8s sheet: armband, glove, AR glasses, headphones"><img width="1600" height="1108" data-w="1600" src="../../assets/ipod/crazy8-2.jpg" style="flex:1.444" alt="Crazy 8s sheet: shoe with controls, ring, glove"><img width="1600" height="1095" data-w="1600" src="../../assets/ipod/crazy8-3.jpg" style="flex:1.461" alt="Crazy 8s sheet: earphones, glove, armband, glasses, speaker"><img width="1232" height="1445" data-w="1232" src="../../assets/ipod/crazy8-4.jpg" style="flex:.853" alt="Crazy 8s sheet: armband with display, clip player, rotary control"></div>
+</div><figcaption>Crazy 8s</figcaption></figure>
+<h3>Three concepts in detail</h3>
+<p>Based on the insights from the Crazy 8s, each of us worked out one idea in more detail as a concept, resulting in three concepts. For this we drew more precisely how we imagine the operation and what could work well about it.</p><p class="klebe">Using dot stickers, we marked on all sketches what seemed interesting to us.</p>
+<div class="g3 concepts rv">
+<div class="dcard"><figure class="rv zoom"><img width="1600" height="1126" data-w="1600" src="../../assets/ipod/konzept-auge.jpg" alt="Concept sketch The Eye"></figure><h3>The Eye</h3><p>A device that watches what you do while training, like a webcam. From this it learns your preferences and adapts the music.</p></div>
+<div class="dcard"><figure class="rv zoom"><img width="1600" height="1126" data-w="1600" src="../../assets/ipod/konzept-handschuh.jpg" alt="Concept sketch glove with play/pause, back and forward"></figure><h3>Glove</h3><p>Play/pause on the back of the hand, forward and back on the cuff. This concept did not really convince us.</p></div>
+<div class="dcard"><figure class="rv zoom"><img width="1600" height="1126" data-w="1600" src="../../assets/ipod/konzept-armband.jpg" alt="Concept sketch armband with display, buttons and magnetic mount"></figure><h3>Armband</h3><p>An armband with a display and a few buttons. It also had voice and gesture control and a detachable, magnetic display that you can hang somewhere while training.</p></div>
+</div>
+<div class="dcard ziel rv"><div class="kicker">Pursued</div><h2>The armband in its simplest form</h2><p>The display shows which menu you are currently in. There are also a few buttons directly on the band, which let you stop a song, for example, without using the display.</p></div></div></div></div></div></section><section id="decide"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Decide</b></span><h2>Armband or headphones?</h2></div><div class="body"><div class="daten ipod"><p>Before committing, we took one more step back. The fewer devices you wear on your body, the better. You need headphones to listen to music anyway, so the controls could be built right into them. So we compared our armband idea with the headphone idea.</p>
+<div class="g2 rv">
+<div class="dcard"><div class="kicker">Chosen</div><h2>Armband</h2>
+<p>Pros</p><ul><li>Visual feedback always available</li><li>Intuitive and fast operation</li><li>Clearly structured interaction</li></ul>
+<p>Cons</p><ul><li>One more device on the body</li></ul></div>
+<div class="dcard"><div class="kicker">Rejected</div><h2>Headphones</h2>
+<p>Pros</p><ul><li>Hands-free, 2-in-1 solution</li><li>No extra device needed</li></ul>
+<p>Cons</p><ul><li>No visual feedback</li><li>Button assignment hard to remember</li><li>Too many functions in a small space</li></ul></div>
+</div>
+<p>Feedback was the deciding factor. With headphones you never see where you are. Navigating a menu therefore quickly becomes tedious, whether through many small buttons or by voice. With voice control you have to wait for the spoken answer after every command and still do not know which songs are available, because you cannot see them. That would have landed us right back at the problems of the old iPod.</p>
+<h3>Which functions need a real button?</h3>
+<p>Then we sat down and considered which functions you really need while training and which of them should get a real button. The decision was quick. Play/pause, forward, back, louder and quieter are on physical buttons, so you can find them without looking. Everything that requires orientation, meaning menu, playlists and songs, runs on the touch display. So that you do not depend on touch even with sweaty fingers, the most important functions stay on real buttons.</p>
+<div class="keys rv" role="list" aria-label="Essential physical buttons"><div class="key" role="listitem"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5.5v13l11-6.5z"/></svg><span>Play</span></div><div class="key" role="listitem"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg><span>Pause</span></div><div class="key" role="listitem"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="5.5" width="2" height="13" stroke="none"/><path d="M19 5.5v13L9 12z"/></svg><span>Previous track</span></div><div class="key" role="listitem"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="17" y="5.5" width="2" height="13" stroke="none"/><path d="M5 5.5v13L15 12z"/></svg><span>Next track</span></div><div class="key" role="listitem"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9.5h3L10.5 6v12L6 14.5H3z"/><path fill="none" d="M14 12h6M17 9v6"/></svg><span>Volume up</span></div><div class="key" role="listitem"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9.5h3L10.5 6v12L6 14.5H3z"/><path fill="none" d="M14 12h6"/></svg><span>Volume down</span></div></div></div></div></div></div></section><section id="prototype"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Prototype</b></span><h2>Lots of content, little space</h2></div><div class="body"><div class="daten ipod"><p>The biggest challenge was the small display area. Information had to be reduced to the essentials and controls arranged so that range of functions and clarity stay in balance.</p>
+<div class="g2 rv">
+<div class="dcard"><h3>Armband width</h3><p>The width is based on existing smartwatches. With paper strips on our own arms we checked which size really feels good. Then we drew a large field for the display in the middle. To its right are two fields for forward and back, and on the far right one for play/pause.</p><img width="1400" height="560" data-w="1400" src="../../assets/ipod/armbandbreite.jpg" alt="Paper strip with drawn display and buttons"></div>
+<div class="dcard"><h3>Layout options</h3><p>To save space on the small display, we had two first layout ideas for the lists, a carousel and a card index. The carousel always shows one element large in the middle, with its neighbors above and below.</p><img width="1150" height="420" src="../../assets/ipod/groesse.jpg" alt="Layout options carousel and card index"></div>
+</div>
+<h3>First layouts</h3>
+<p>This is what the first screens looked like. We built the menu as a carousel, and playlists and songs as a card index with tabs, in two variants.</p>
+<div class="screens rv"><figure class="rv"><img width="200" height="430" src="../../assets/ipod/layout-1.png" alt="Menu as a carousel"><figcaption>Carousel</figcaption></figure><figure class="rv"><img width="200" height="430" src="../../assets/ipod/layout-2.png" alt="Playlists and songs as card index tabs side by side"><figcaption>Card index</figcaption></figure><figure class="rv"><img width="200" height="430" src="../../assets/ipod/layout-3.png" alt="Playlists and songs as staggered card index tabs"><figcaption>Card index, variant</figcaption></figure></div>
+<h3>Continuing with the carousel</h3>
+<p>We decided to continue with the carousel and designed the first proper drafts in Figma. Besides the menu, we added playlists, a song list, adding to playlists and a Now Playing view. We had Spotify in mind, because many people use it to listen to music and a lot of it works well, and took some inspiration from it.</p>
+<div class="screens five rv"><figure class="rv zoom"><img width="400" height="860" data-w="400" src="../../assets/ipod/figma-1.png" alt="Draft menu as a carousel"><figcaption>Menu</figcaption></figure><figure class="rv zoom"><img width="400" height="860" data-w="400" src="../../assets/ipod/figma-2.png" alt="Draft playlists with cover cards"><figcaption>Playlists</figcaption></figure><figure class="rv zoom"><img width="400" height="860" data-w="400" src="../../assets/ipod/figma-3.png" alt="Draft song list in the carousel"><figcaption>Song list</figcaption></figure><figure class="rv zoom"><img width="400" height="860" data-w="400" src="../../assets/ipod/figma-4.png" alt="Draft adding a song to a playlist"><figcaption>Add to playlist</figcaption></figure><figure class="rv zoom"><img width="400" height="860" data-w="400" src="../../assets/ipod/figma-5.png" alt="Draft Now Playing"><figcaption>Now Playing</figcaption></figure></div>
+<h3>Life-size printouts</h3>
+<p>What looks good on screen is often too small on the wrist. So we printed every iteration at actual size and tested it on the arm. This showed early on which type and which buttons were too small.</p>
+<figure class="rv zoom"><img width="777" height="745" data-w="777" src="../../assets/ipod/ausdrucke-1.jpg" alt="Five printed screens on paper strips: menu, playlists, song list, add to playlist, Now Playing"><figcaption>First printouts</figcaption></figure>
+<h3>Less focus on adding</h3>
+<p>After the first printouts we revised the design further. Adding to playlists carried too much weight in the first drafts. Instead, you can now simply like a song, and it ends up in your favorites.</p>
+<h3>From mock-up to Figma prototype</h3>
+<p>In parallel, the armband took shape as a mock-up in Figma: a dark, plain band with the display at the top, below it a rocker for forward and back and a large play/pause button. Volume up and down are on the side of the band.</p>
+<figure class="rv zoom"><img width="2360" height="1136" data-w="2400" src="../../assets/ipod/armband-varianten.jpg" alt="The armband in Figma in several views and stages of refinement"><figcaption>The armband in Figma, in several views and stages of refinement</figcaption></figure>
+<p>After many iterations, the screens were finally designed. We also finished the click prototype in Figma.</p>
+<figure class="rv zoom"><img width="3240" height="1000" data-w="3240" src="../../assets/ipod/figma-proto.jpg" alt="Five final screens: menu, playlists, playlist selection, song list, Now Playing"><figcaption>Final screens: menu, playlists, selection, song list, Now Playing</figcaption></figure>
+<p>We then placed the final screens into the armband and printed them together.</p>
+<figure class="rv zoom"><img width="777" height="1036" data-w="777" src="../../assets/ipod/ausdrucke-2.jpg" alt="Four printed armbands with the final screens: menu, playlists, song list, Now Playing"><figcaption>Final screens in the armband, printed</figcaption></figure></div></div></div></div></section><section id="test"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Test</b></span><h2>User test</h2></div><div class="body"><div class="daten ipod"><p>Five test participants used the Figma prototype while thinking aloud. The tasks were based on those of the original iPod test, which we knew from the interaction mapping. This let us compare the two tests better.</p>
+<div class="setup rv"><div class="col"><h3>Setup</h3><p>The participants were given a printed armband so they could get a feel for the size of the buttons and how to use them. To make the touch controls feel as realistic as possible too, we showed the armband at actual size on an iPad, where it could be operated by touch.</p></div><div class="col"><h3>Test tasks</h3><div class="tasks rv">
+<div class="dcard step"><h3>Task 1</h3><p>Play a song from the playlist “Sommer 26”.</p></div>
+<div class="dcard step"><h3>Task 2</h3><p>Navigate back to the playlists, choose “Classic Jazz” and play “Fly Me to the Moon” by Frank Sinatra.</p></div>
+<div class="dcard step"><h3>Task 3</h3><p>Finally, adjust the volume.</p></div>
+</div></div></div>
+<h3>Test results</h3>
+<div class="g2 rv">
+<div class="dcard"><div class="kicker">Positive</div><ul><li>Basic controls were perceived as intuitive</li><li>Good overview of the main functions</li></ul></div>
+<div class="dcard"><div class="kicker">Negative</div><ul><li>Back navigation and menu structure not always clear</li><li>Several play buttons caused confusion</li><li>The volume control was not found right away</li><li>Button size, position and appearance of shuffle and repeat needed fine-tuning</li></ul></div>
+</div>
+<h3>Prototype after the test</h3>
+<p>After the test we revised the prototype in several places, shown before on the left and after on the right.</p>
+<div class="change rv">
+<div class="dcard"><h3>Song list</h3><ul><li><b>One play icon fewer</b>In the playlist view there is now only one way to play.</li><li><b>Shuffle moves</b>Shuffle now sits in the song view.</li></ul></div>
+<figure class="rv zoom"><img width="980" height="835" data-w="980" src="../../assets/ipod/aenderung-liste.jpg" alt="Song list before and after the test: play icon and shuffle button removed"></figure>
+</div>
+<div class="change rv">
+<div class="dcard"><h3>Now Playing</h3><ul><li><b>Carousel for extras</b>Like, shuffle and repeat are in a small carousel in the song view.</li></ul></div>
+<figure class="rv zoom"><img width="990" height="835" data-w="990" src="../../assets/ipod/aenderung-nowplaying.jpg" alt="Now Playing before and after the test: extras as a carousel"></figure>
+</div>
+<div class="dcard ziel rv"><h3>Physical buttons</h3><ul><li><b>Size adjusted</b>We reworked the size of the play button and volume buttons.</li></ul></div></div></div></div></div></section><section id="ergebnis"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Outcome</b></span><h2>The music armband</h2></div><div class="body"><div class="daten ipod"><p>The design sprint results in a concept for a music armband for the gym. The basic functions are on physical buttons, a small touch display handles menu, playlists and songs. We built it as a clickable Figma prototype and tested it with users.</p>
+<figure class="rv zoom"><img width="1920" height="1080" data-w="1920" src="../../assets/ipod/hero.jpg" alt="Final armband: front view with display and buttons, side view and clasp"><figcaption>Final prototype</figcaption></figure>
+<div class="cols rv">
+<figure class="rv"><img width="702" height="674" src="../../assets/ipod/screens-menu.jpg" alt="Menu and playlist screens in the carousel"><figcaption>Menu and playlists as a vertical carousel</figcaption></figure>
+<div>
+<h3>How the interface works</h3>
+<ul class="takeaways">
+<li><b>Menu</b>Music, settings and Bluetooth as a carousel. The active element is large, the dots at the edge show the position.</li>
+<li><b>Playlists</b>Large cover cards with the number of songs, a clear back button bottom left.</li>
+<li><b>Mini player</b>The bottom always shows which song is on and whether it is playing.</li>
+<li><b>Status bar</b>Time, Bluetooth and battery at a glance.</li>
+<li><b>Now Playing</b>Visualizer, progress and a carousel for like, shuffle and repeat.</li>
+</ul>
+</div>
+</div>
+<figure class="rv"><video aria-label="A run-through of the Figma prototype: from the menu through playlists and song list to the Now Playing view and the volume." controls muted playsinline preload="metadata" src="../../assets/ipod/prototyp.mp4"></video><figcaption>Video of the Figma prototype</figcaption><div><a class="btn" href="https://www.figma.com/proto/8KBPrcA5mHEyvISsM3WE2R/Prototype-IPOD-Nano?node-id=385-2206&amp;viewport=45%2C356%2C0.24&amp;t=DlQUVzKgrcxuB7Qj-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=385%3A2206&amp;page-id=385%3A2205" target="_blank" rel="noopener">Try the click prototype in Figma</a></div></figure>
+<h3>iPod and armband compared</h3>
+<p>In the test, the new concept solved the main problems of the iPod better. The controls were clearer, and playback status and navigation were visible at all times.</p>
+<div class="vs rv">
+<div><div class="kicker">iPod problems</div><ul><li>Unclear control logic</li><li>Ambiguous controls</li><li>Missing visual feedback</li><li>Complex navigation</li></ul></div>
+<div><div class="kicker">Armband result</div><ul><li>Controls were mostly perceived as intuitive</li><li>Clearer controls</li><li>Playback status and navigation always visible</li><li>Playlists were easy to switch, back navigation can still be improved</li></ul></div>
+</div>
+<p>The test was small, though: five people used the prototype. So we do not yet know whether the changes made after the test actually improve usability. That would take further testing.</p></div></div></div></div></section><section id="rueckblick"><div class="wrap"><div class="row"><div class="side rv"><span class="label"><b>Reflection</b></span><h2>What I learned from the sprint</h2></div><div class="body"><div class="daten ipod"><p>The design sprint showed that a lot can be achieved in a few fixed days when every phase has a clear goal. This leads to insights about planning, testing and teamwork.</p>
+<div class="g2 rv">
+<div class="dcard"><h3>Planning matters</h3><p>It helps to decide in advance what happens by when, even day by day. Especially in a design sprint, everyone should know what takes place when.</p></div>
+<div class="dcard"><h3>Short sessions, one clear problem</h3><p>With a few short sessions over a few days, a concrete problem can be solved in a focused way, and the time pressure helps. This approach also suits other projects where a solution is needed quickly and with fresh ideas.</p></div>
+
+<div class="dcard"><h3>Test more often</h3><p>The user tests were very revealing. They are a reality check for what you have built and show what works less well than expected. Ideally, you test in almost every phase.</p></div>
+<div class="dcard"><h3>Test at actual size</h3><p>Even very simple prototypes such as the cut-out paper armbands teach you a lot. The printouts on the arm showed what was too small faster than any screen.</p></div>
+
+<div class="dcard"><h3>Tasks and communication</h3><p>Everyone on the team should know what they have to do. That includes talking to each other regularly.</p></div>
+<div class="dcard"><h3>Open to other ideas</h3><p>In teamwork it is important to stay open, not to get too attached to your own ideas and to be willing to drop them quickly.</p></div>
+</div></div></div></div></div></section><div class="wrap quelle"><div class="row"><div class="side"></div><div class="body"><p class="notiz">Image credit: iPod drawing via Wikimedia Commons, House (CC BY-SA 3.0)</p></div></div></div>
+</main>
+<footer><nav class="wrap more" aria-labelledby="more-h"><h2 id="more-h">More projects</h2><ul><li><a href="dymo.html"><span class="thumb"><img width="1920" height="1080" src="../../assets/dymo/hero.jpg" alt="" loading="lazy"></span><span class="name">Interaction Mapping</span></a></li><li><a href="daten.html"><span class="thumb"><img width="1600" height="900" src="../../assets/daten/hero.jpg" alt="" loading="lazy"></span><span class="name">What Makes Germany Grow</span></a></li><li><a href="wecker.html"><span class="thumb"><img width="1800" height="1013" src="../../assets/wecker/hero.jpg" alt="" loading="lazy"></span><span class="name">Dein Wecker</span></a></li></ul></nav><div class="wrap"><span>© 2026 Jeremy Blachetta</span><a href="../datenschutz.html">Privacy</a></div></footer>
+<script src="../../js/main.js"></script>
+</body>
+</html>

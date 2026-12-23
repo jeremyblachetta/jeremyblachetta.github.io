@@ -1,3 +1,5 @@
+// Texte, die erst im Browser entstehen, in der Sprache der Seite
+function t_(de,en){return document.documentElement.lang==='en'?en:de}
 (function(){
   var nav=document.querySelector('.nav');
   var onScroll=function(){nav.classList.toggle('scrolled',scrollY>10)};
@@ -32,7 +34,7 @@
   var secs=[].slice.call(document.querySelectorAll('.cs > section[id]'));
   if(secs.length){
     var body=document.createElement('div');body.className='cs-body wrap';
-    var toc=document.createElement('nav');toc.className='toc';toc.setAttribute('aria-label','Abschnitte');
+    var toc=document.createElement('nav');toc.className='toc';toc.setAttribute('aria-label',t_('Abschnitte','Sections'));
     var col=document.createElement('div');col.className='cs-col';
     secs[0].parentNode.insertBefore(body,secs[0]);
     body.appendChild(toc);body.appendChild(col);
@@ -60,19 +62,19 @@
   var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
   var lbi=lb.querySelector('img');
   // Vergrößern auch per Tastatur (Tab, Enter, Escape)
-  lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Vergrößerte Ansicht, mit Escape schließen');lb.tabIndex=-1;
+  lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label',t_('Vergrößerte Ansicht, mit Escape schließen','Enlarged view, press Escape to close'));lb.tabIndex=-1;
   var last=null;
   var grp=[],gi=0;
   var blaettern=function(d){return function(e){e.stopPropagation();gi=(gi+d+grp.length)%grp.length;var im=grp[gi];last=im;lbi.src=im.currentSrc||im.src;lbi.alt=im.alt}};
-  var prev=document.createElement('button');prev.type='button';prev.className='lb-nav lb-prev';prev.setAttribute('aria-label','Vorheriges Bild');prev.textContent='\u2039';
-  var nxt=document.createElement('button');nxt.type='button';nxt.className='lb-nav lb-next';nxt.setAttribute('aria-label','Nächstes Bild');nxt.textContent='\u203A';
+  var prev=document.createElement('button');prev.type='button';prev.className='lb-nav lb-prev';prev.setAttribute('aria-label',t_('Vorheriges Bild','Previous image'));prev.textContent='\u2039';
+  var nxt=document.createElement('button');nxt.type='button';nxt.className='lb-nav lb-next';nxt.setAttribute('aria-label',t_('Nächstes Bild','Next image'));nxt.textContent='\u203A';
   prev.addEventListener('click',blaettern(-1));nxt.addEventListener('click',blaettern(1));lb.appendChild(prev);lb.appendChild(nxt);
   var open=function(img){last=img;lbi.src=img.currentSrc||img.src;lbi.alt=img.alt;
     var g=img.closest('.gal');grp=g?Array.prototype.slice.call(g.querySelectorAll('img')):[];gi=grp.indexOf(img);
     lb.classList.toggle('multi',grp.length>1);lb.classList.add('open');lb.focus()};
   var close=function(){if(!lb.classList.contains('open'))return;lb.classList.remove('open');if(last)last.focus({preventScroll:true})};
   document.querySelectorAll('figure.zoom img').forEach(function(img){
-    img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label',(img.alt||'Bild')+', vergrößern');
+    img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label',(img.alt||t_('Bild','Image'))+t_(', vergrößern',', enlarge'));
     img.addEventListener('click',function(){open(img)});
     img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img)}});
   });
@@ -84,7 +86,7 @@
   var next=document.querySelector('footer .more');
   if(next){
     var up=document.createElement('div');up.className='totop wrap';
-    up.innerHTML='<button type="button" aria-label="Nach oben"><span aria-hidden="true">↑</span></button>';
+    up.innerHTML='<button type="button" aria-label="'+t_('Nach oben','Back to top')+'"><span aria-hidden="true">↑</span></button>';
     var qn=document.querySelector('.quelle');
     if(qn){var nt=qn.querySelector('.notiz');up.insertBefore(nt,up.firstChild);up.classList.add('has-note');qn.remove()}
     main.appendChild(up);
@@ -105,7 +107,7 @@
 
   // Sprungmarke für Tastaturnutzung
   main.id='inhalt';main.tabIndex=-1;
-  var skip=document.createElement('a');skip.className='skip';skip.href='#inhalt';skip.textContent='Zum Inhalt springen';
+  var skip=document.createElement('a');skip.className='skip';skip.href='#inhalt';skip.textContent=t_('Zum Inhalt springen','Skip to content');
   document.body.insertBefore(skip,document.body.firstChild);
 })();
 // Pfeil auf der Startseite blendet beim Scrollen aus
